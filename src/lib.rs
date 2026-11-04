@@ -7,6 +7,7 @@ Types for specifying the positioning of coils in stem - a Simulation Toolbox for
 Electric Motors. The [stem book](https://stefanmathis.github.io/stem_book/)
 provides a comprehensive guide to the framework, while this crate's
 documentation describes its API.
+
  */
 #![doc = include_str!("../docs/main.md")]
 #![deny(missing_docs)]
