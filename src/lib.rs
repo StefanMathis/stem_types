@@ -1,14 +1,24 @@
 /*!
+![stem][stem_logo.svg]
+
 [`Zone`]: crate::Zone
 [`CoilLayout`]: crate::CoilLayout
 [`SpatialOrder`]: crate::SpatialOrder
 
 Types for specifying the positioning of coils in stem - a Simulation Toolbox for
-Electric Motors. The [stem book](https://stefanmathis.github.io/stem_book/)
+Electric Machines. The [stem book](https://stefanmathis.github.io/stem_book/)
 provides a comprehensive guide to the framework, while this crate's
 documentation describes its API.
 
  */
+#![cfg_attr(feature = "doc-images",
+cfg_attr(all(),
+doc = ::embed_doc_image::embed_image!("stem_logo.svg", "docs/img/stem_logo.svg"),
+))]
+#![cfg_attr(
+    not(feature = "doc-images"),
+    doc = "**Doc images not enabled**. Compile docs with `cargo doc --features 'doc-images'` and Rust version >= 1.54."
+)]
 #![doc = include_str!("../docs/main.md")]
 #![deny(missing_docs)]
 

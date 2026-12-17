@@ -2,7 +2,7 @@
 name = "stem_types"
 version = "0.1.0"
 edition = "2024"
-description = "Types for specifying the positioning of coils in stem - a Simulation Toolbox for Electric Motors."
+description = "Types for specifying the positioning of coils in stem - a Simulation Toolbox for Electric Machines."
 readme = "README.md"
 license  = "MIT OR Apache-2.0"
 repository = "https://github.com/StefanMathis/stem_types.git"
@@ -20,7 +20,7 @@ doc-images = ["dep:embed-doc-image"]
 # Dependencies needed for the example "winding_zone_plots", but commented out
 # here to avoid circular dependencies when publishing.
 # stem_core = { version = "0.2.0", features = ["cairo"] }
-# planar_geo = { version = "0.6.0" , features = ["cairo"]}
+# planar_geo = { version = "0.7.0" , features = ["cairo"]}
 # cairo_viewport = { version = "0.3"}
 
 [package.metadata.docs.rs]
